@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Báo tường 20/11 - Lớp 12A9</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        .container {
+            width: 900px;
+            margin: auto;
+            background: white;
+            padding: 15px;
+            border: 1px solid gray;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkred;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 18px;
+            color: black;
+        }
+
+        p {
+            text-align: justify;
+            font-size: 14px;
+        }
+
+        hr {
+            margin: 15px 0;
+        }
+
+        .row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .col {
+            flex: 1;
+        }
+
+        .images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .images img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border: 1px solid #ccc;
+        }
+
+        video {
+            width: 100%;
+            height: 250px;
+            border: 1px solid #ccc;
+        }
+
+        .form-box {
+            margin-top: 15px;
+            border: 1px solid #aaa;
+            padding: 10px;
+            width: 250px;
+            font-size: 13px;
+        }
+
+        input, textarea {
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 15px;
+            font-style: italic;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Tiêu đề -->
+    <h1>🌸 Tri ân thầy cô 🌸</h1>
+    <h2>Chào mừng ngày Nhà giáo Việt Nam 20/11</h2>
+
+    <hr>
+
+    <!-- Nội dung -->
+    <p>
+        Ngày 20/11 hằng năm là dịp để mỗi học sinh bày tỏ lòng biết ơn sâu sắc 
+        tới những người thầy, người cô đã tận tụy dìu dắt chúng em trên con đường tri thức.
+        Thầy cô không chỉ dạy chữ mà còn dạy chúng em cách làm người, cách sống đẹp và có ích.
+    </p>
+
+    <p>
+        Nhân ngày Nhà giáo Việt Nam, tập thể lớp 12A1 xin kính chúc các thầy cô luôn mạnh khỏe,
+        hạnh phúc và tiếp tục thắp sáng ngọn lửa đam mê trong sự nghiệp trồng người cao quý.
+    </p>
+
+    <hr>
+
+    <!-- Châm ngôn -->
+    <h2>✨ Những câu nói hay về thầy cô ✨</h2>
+    <p>
+        “Người thầy giỏi là người truyền cảm hứng, chứ không chỉ truyền đạt kiến thức.” <br>
+        “Ơn thầy soi lối mở đường, cho con vững bước dặm trường tương lai.”
+    </p>
+
+    <hr>
+
+    <!-- Ảnh và Video -->
+    <div class="row">
+
+        <!-- Cột ảnh -->
+        <div class="col">
+            <h2>📷 Góc ảnh kỷ niệm</h2>
+
+            <div class="images">
+                <img src="cô.jpeg">
+                <img src="cô giáo.png">
+                <img src="teacher.webp">
+                <img src="hồng.jpg">
+            </div>
+        </div>
+
+        <!-- Cột video -->
+        <div class="col">
+            <h2>🎥 Video tri ân</h2>
+            <video controls>
+                <source src="video.mp4" type="video/mp4">
+                Trình duyệt không hỗ trợ video.
+            </video>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- Form góp ý -->
+    <div class="form-box">
+        <h3>📩 Gửi lời tri ân</h3>
+
+        Họ và tên:
+        <input type="text">
+
+        Lời nhắn:
+        <textarea rows="3"></textarea>
+
+        <button>Gửi</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        Báo tường lớp 12A4 - Chào mừng ngày 20/11 ❤️
+    </footer>
+
+</div>
+
+</body>
+</html>
